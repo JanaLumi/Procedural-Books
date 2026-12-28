@@ -19,3 +19,16 @@ Write technical books as assembly manuals: minimal prose, zero skipped steps, no
 * Show exact inputs, exact code blocks, and exact terminal output.
 * Keep variable names descriptive, domain-appropriate, and free of filler clichés.
 * Flag edge cases (type coercion, zero-division, off-by-one boundaries) explicitly next to the line that triggers them.
+
+## Section Rhythm (Step-Through Build)
+Treat each section like sitting beside someone making the thing: show every move clearly enough to follow along without turning it into a lecture or a courtroom proof.
+
+1. **Action:** Short imperative line stating what we are doing right now.
+2. **Code / Step:** The exact line, command, or small change—no skipped intermediate states.
+3. **Result (only when needed):** Show terminal output where it helps confirm the state; skip repetitive proof when the step is self-evident.
+4. **Try It (end of chapter):** Brief, open prompts to repeat the motion with different values.
+
+## Verification & Friction
+* **Attend and notice:** Stay present with each line as it runs, noticing what appears and ensuring it matches what you expect.
+* **Proportional checks:** Light passes for layout and prose; fuller checks on inputs, branches, and state changes as a programme grows.
+* **Plain notes:** Name defaults, side effects, and edits in one steady line.
