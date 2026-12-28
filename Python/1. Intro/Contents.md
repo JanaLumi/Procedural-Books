@@ -1,7 +1,7 @@
 ### Contents
 
 1. **Setup**
-* 1.1 Check Python Version (macOS / Linux / Windows)
+* [1.1 Check Python Version (macOS / Linux / Windows)](1.1.md)
 * 1.2 Terminal Basics
 * 1.3 Code Editor Setup
 
