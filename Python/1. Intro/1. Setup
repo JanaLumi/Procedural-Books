@@ -1,0 +1,13 @@
+# 1. Setup
+
+Setting up Python places an interpreter executable, a standard library, and optional package tools onto local storage, then registers a command name so a terminal can locate that binary.
+
+## What Each Piece Does
+* **Interpreter (`python` / `python3`):** Reads source files and executes bytecode locally.
+* **Standard library:** Ships with the interpreter and provides core modules (files, math, text) without network downloads.
+* **Distributions (e.g., Anaconda, Miniconda):** Bundle the interpreter alongside pre-built scientific packages, environments, and third-party channels.
+* **`PATH` entry:** Maps a command name in the shell to a specific directory on disk; multiple entries resolve in order.
+
+## Sources
+* Official CPython downloads and release notes: `https://www.python.org/downloads/`
+* Distribution documentation (for checking included packages and licences): `https://www.anaconda.com/download`
