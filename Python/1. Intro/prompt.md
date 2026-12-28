@@ -11,3 +11,16 @@ Treat the reader as a GUI-only beginner with zero terminal assumptions—write l
 - Include deterministic file-creation commands (UTF-8, no BOM, no hidden `.txt` suffixes) plus one install path and one built-in fallback per OS.
 - Use UK/Commonwealth spelling, metric units, and EUR for any local pricing.
 - Keep numbering sequential and avoid `<details>` accordions unless explicitly requested.
+
+### UX Writing
+Do not front-load "just in case" explanations, definitions, or reference facts. Introduce a concept, flag, or command only at the exact step where the user will immediately use it in an action or exercise. Keep conceptual notes minimal and tied to that action; allow only brief command-prompt navigation orientation where needed to stay unstuck. Assume learners will not retain anything they do not apply straight away.
+
+### Handoff Snapshot — Story Rainbow (Python Introduction)
+
+* **Notebook:** Story Rainbow - Python Introduction (`***`)
+* **Drafted chapters:** Chapters 3 (revised summary + 3.1–3.10), 4 (revised summary + 4.1–4.7), 5 (5.1–5.6), 6 (6.1–6.7).
+* **Checkpoints:** `fragment_00.py` through `fragment_04.py` (`00-dusk-relay` arc).
+* **Remaining:** Chapters 7–8 (coastal route dictionaries, conditional relays, exercises), Chapter 9 (capstone puzzle), and optional 5.3 aliasing/copy check.
+* **Style rules:** UK/Commonwealth spelling, metric units (`km`, `EUR`), computer `program`, minimal/non-pedagogical prose, no ending spoiler in chat.
+
+To re-anchor on return, paste this block and name the next section to draft.
